@@ -4,8 +4,8 @@
 
 # My Lapras Potfolio
 <!--START_SECTION:lapras-card-->
-<p ><a href="https://lapras.com/public/GPQHVZE" target="_blank" rel="noopener noreferrer"><img alt="GPQHVZEのLAPRASでのスコアは次の通りです: エンジニアリング: 3.83 / 5.0, ビジネス: 3.8 / 5.0, インフルエンス: 3.49 / 5.0." src="https://lapras-card-generator.vercel.app/api/svg?e=3.83&b=3.8&i=3.49&b1=%23020e27&b2=%230e5593&i1=%2303102f&i2=%231688bf&l=ja" width="400" ></a>  
-Last Updated on 12/27/2026, 5:17:26 AM</p>
+<p ><a href="https://lapras.com/public/GPQHVZE" target="_blank" rel="noopener noreferrer"><img alt="GPQHVZEのLAPRASでのスコアは次の通りです: エンジニアリング: 3.64 / 5.0, ビジネス: 3.8 / 5.0, インフルエンス: 3.49 / 5.0." src="https://lapras-card-generator.vercel.app/api/svg?e=3.64&b=3.8&i=3.49&b1=%23020e27&b2=%230e5593&i1=%2303102f&i2=%231688bf&l=ja" width="400" ></a>  
+Last Updated on 12/28/2026, 5:48:29 AM</p>
 <!--END_SECTION:lapras-card-->
 
 # My Github Profile Trophy
